@@ -3,13 +3,11 @@
 ![Banner com o texto ChatDeViz, o nome do site](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/banner.png)
 
 ## Descrição
-<!-- Inclua na breve descrição as seguintes informações: -->
-<!-- - a principal função de seu programa (e.g. gerenciador de datasets) -->
 O ChatDeViz é um sistema que permite utilizar as capacidades do Large Language Model (LLM) da OpenAI por meio do seu chat, o ChatGPT, para gerar e avaliar respostas no processo inicial de design de visualização de dados. Esse sistema utiliza o modelo para recuperar as informações adicionadas no treinamento e a gerar novas informações para ajudar a usuários não especialistas da área de visualização de dados a realizarem pesquisas e avaliações de possibilidades de resposta de visualização de dados.
 
 O ChatDeViz permite que usuários não especialistas em visualização de dados possam, por meio de um caminho guiado pelo sistema, coletar informações sobre como e quais visualizações utilizar para possivelmente resolver os seus problemas de visualização de dados.
 
-Neste sistema o usuário poderá inserir o possível consumidor da visualização, o seu objetivo e esperar que o sistema gere as possibilidades de resposta. Em outro fluxo, o usuário também poderá pedir ao sistema para avaliar a qualidade de algumas visualizações com relação a um determinado objetio e indicar qual dentre elas é a mais adequada.
+Neste sistema o usuário poderá inserir o possível consumidor da visualização, o seu objetivo e esperar que o sistema gere as possibilidades de resposta. Em outro fluxo, o usuário também poderá pedir ao sistema para avaliar a qualidade de algumas visualizações com relação a um determinado objetivo e indicar qual dentre elas é a mais adequada.
 
 Por se tratar de usuários não especialistas em visualização de dados, esse sistema buscou embutir em uma interface de interação comandos padrão para gerar e avaliar as visualizações de dados
 
@@ -33,7 +31,7 @@ Para esse sistema focaremos no uso prático do modelo para duas ações relacion
 
 Tânia, coordenadora do curso de Design Digital em uma universidade pública do Brasil, é uma pessoa que, para trabalhar melhor em sua rotina de gestora, gosta de ter as informações que mais utiliza de uma maneira visual. Dessa forma, quando qualquer pessoa desejar saber sobre a informação, ela poderá apenas indicar, sem necessariamente explicar.
 
-A coordenadora precisará apresentar as informações sobre o rendimento dos alunos na cadeira de Fundamentos de Programação para o conselho do Campus. Para isso, ela utilizará o ChatDeViz para descobrir quais as possíveis visualizações que poderia usar para mostrar de maneira clara os dados. Ela poderá utilizar essas informções para ajudar a construir a visualização com base na descrição e variáveis indicadas.
+A coordenadora precisará apresentar as informações sobre o rendimento dos alunos na cadeira de Fundamentos de Programação para o conselho do Campus. Para isso, ela utilizará o ChatDeViz para descobrir quais as possíveis visualizações que poderia usar para mostrar de maneira clara os dados. Ela poderá utilizar essas informações para ajudar a construir a visualização com base na descrição e variáveis indicadas.
 
 ### Cenário Positivo 2 
 
@@ -51,7 +49,7 @@ Por se tratar de um sistema linear e fechado para alterações no código, ela n
 
 ### Cenário Negativo 2
 
-Carlos, o gerente do setor de vendas da Loja A, que precisava apresentar para todo o grupo de investidores o faturamento do mês, inseriu as possibilidades de resposta no modelo, porém o modelo não entendeu corretamente a formatação da entrada e respondeu com uma única resposta a avalição de todos os exemplos.
+Carlos, o gerente do setor de vendas da Loja A, que precisava apresentar para todo o grupo de investidores o faturamento do mês, inseriu as possibilidades de resposta no modelo, porém o modelo não entendeu corretamente a formatação da entrada e respondeu com uma única resposta a avaliação de todos os exemplos.
 
 Ele percebeu o problema e percebeu que, para resolvê-lo, teria que inserir novamente as informações e, por estar sem tempo, resolveu abandonar o sistema.
 
@@ -59,13 +57,13 @@ Ele percebeu o problema e percebeu que, para resolvê-lo, teria que inserir nova
 
 ## Documentação Técnica do Projeto
 
-Este sistema está fundamentado em duas grandes linhas de pesquisa, a de visualização de dados e a de LLMs. Essa fundamentação permitiu que nós explorassemos as qualidades das LLMs para ajudar em outra na linha de visualização de dados e assim criar um sistema para ajudar a usuários não especialistas no processo inicial do design de uma visualização.
+Este sistema está fundamentado em duas grandes linhas de pesquisa, a de visualização de dados e a de LLMs. Essa fundamentação permitiu que nós explorássemos as qualidades das LLMs para ajudar em outra na linha de visualização de dados e assim criar um sistema para ajudar a usuários não especialistas no processo inicial do design de uma visualização.
 
 Nesta seção apresentamos a arquitetura e o código que utilizamos para construir essa ferramenta. Esses dois pontos poderão ajudar a lhe guiar para estender esse trabalho ou criar algo novo usando este como base.
 
 ### Arquitetura do sistema
 
-Para melhor entendimento da arquitetura do projeto, dividimos esta seção nas duas principais funcionalidades do sistema até o momento atual, a geração de opções de resposta e a avaliação de uma lista de possiveis visulizações.
+Para melhor entendimento da arquitetura do projeto, dividimos esta seção nas duas principais funcionalidades do sistema até o momento atual, a geração de opções de resposta e a avaliação de uma lista de possíveis visualizações.
 
 #### 1. Geração de opções de resposta
 
@@ -122,19 +120,19 @@ Para melhor entendimento, as imagens serão adicionadas em ordem de navegação.
 
 ### Gerar opções
 ![Preenchendo informações do trabalho](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/1.jpeg)
-![Preenchendo informações do problena](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/2.jpeg)
+![Preenchendo informações do problema](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/2.jpeg)
 ![Preenchendo informações do visualizador](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/3.jpeg)
 ![Conferência do comando para geração](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/5.jpeg)
 ![Carregando informações](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/6.jpeg)
-![Apresentnado os resultados](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/7.jpeg)
+![Apresentando os resultados](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/gerarOpcoes/7.jpeg)
 
 ### Analisar opções
 ![Preenchendo informações do trabalho](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/1.jpeg)
-![Preenchendo informações do problena](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/2.jpeg)
+![Preenchendo informações do problema](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/2.jpeg)
 ![Preenchendo a lista de ideias de visualização de dados para o problema](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/3.jpeg){ width=50% }
 ![Conferência do comando para geração](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/4.jpeg)
 ![Carregando informações](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/5.jpeg)
-![Apresentnado os resultados](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/6.jpeg)
+![Apresentando os resultados](https://github.com/eoqmoreno/ChatDeViz/blob/main/assets/avaliarOpcoes/6.jpeg)
 
 ## Manual de Utilização
 
